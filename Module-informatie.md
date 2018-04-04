@@ -5,3 +5,10 @@ De module informatie bestaat uit de volgende informatie:
 - goal: string
 - learningOutcome: string
 - date: date
+
+Functionaliteiten:
+- Module weergeven
+- Module selecteren
+- Module toevoegen
+- Module verwijderen
+- Module aanpassen
